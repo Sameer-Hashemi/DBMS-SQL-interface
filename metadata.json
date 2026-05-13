@@ -1,0 +1,6 @@
+{
+  "name": "DBMS SQL Interface",
+  "description": "An interactive SQL web client required by the database project guidelines. Displays schema, accepts SQL queries, and renders output as HTML tables.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

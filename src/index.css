@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-bg: #09090b;
+  --color-card: #18181b;
+  --color-accent: #6366f1;
+  --color-success: #10b981;
+  --color-border: #27272a;
+  --color-text-dim: #a1a1aa;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: #eeeeee;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3f3f46;
+}
+
+/* Base UI Gradients & Patterns */
+.bg-grid-pattern {
+  background-size: 30px 30px;
+  background-image: linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+}
+
+.bg-dot-pattern {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.1) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+/* Override Prism.js Theme slightly to fit tailwind colors */
+code[class*="language-"],
+pre[class*="language-"] {
+  text-shadow: none !important;
+  color: #d4d4d8 !important;
+}
+.token.keyword { color: #6366f1 !important; }
+.token.operator { color: #a1a1aa !important; }
+.token.punctuation { color: #71717a !important; }
+.token.string { color: #10b981 !important; }
+.token.number { color: #f59e0b !important; }
+.token.boolean { color: #f43f5e !important; }
+.token.function { color: #3b82f6 !important; }
